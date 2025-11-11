@@ -1,0 +1,437 @@
+/* Reset e estrutura base */
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  font-size: 25px; /* base */
+  background-color: #f5faff;
+}
+
+/* Container principal usa flexbox para fixar o rodapé */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #005eb8;
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 150px;
+  height: 150px;
+  object-fit: contain; /* evita distorção */
+}
+
+
+
+
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Conteúdo principal */
+main {
+  flex: 1; /* Expande para empurrar o rodapé para baixo */
+  padding: 20px 20px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: #d9efff;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.hero-texto {
+  max-width: 400px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  color: #003366;
+}
+
+.hero span {
+  font-weight: bold;
+  color: #005eb8;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+
+.hero-img {
+  max-width: 600px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.btn {
+  background-color: #ffcc00;
+  color: #003366;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.btn {
+  transition: background-color 0.3s ease;
+}
+.hero-texto h1 span {
+  color: #ff69b4;
+  font-weight: bold;
+}
+/* Rodapé fixo */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #005eb8;
+  color: #333;
+  padding: 15px 20px;
+  font-size: 14px;
+  text-align: center;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+footer .footer-redes img {
+  width: 30px;     /* Largura da imagem */
+  height: 30px;    /* Altura da imagem */
+  margin: 0 10px;  /* Espaçamento entre os ícones */
+  transition: transform 0.3s ease; /* Animação suave ao passar o mouse */
+}
+
+/* Efeito hover (opcional): aumenta o ícone ao passar o mouse) */
+footer .footer-redes img:hover {
+  transform: scale(1.2);
+}
+
+
+/* Evita que o conteúdo fique escondido atrás do rodapé */
+body {
+  margin: 10;
+  padding-bottom: 70px; /* Altura do footer + espaço */
+}
+/* ====== Seção principal ====== */
+main {
+  text-align: center;        /* Centraliza o título e o conteúdo */
+  padding: 20px 0px;        /* Espaçamento interno (em cima/baixo e nas laterais) */
+  background-color: #f9f9f9; /* Fundo leve para destacar a seção */
+}
+
+/* ====== Título da seção ====== */
+main h2 {
+  font-size: 28px;           /* Tamanho da fonte do título */
+  color: #005eb8;            /* Azul da identidade visual */
+  margin-bottom: 30px;       /* Espaço abaixo do título */
+}
+
+/* ====== Contêiner dos serviços ====== */
+.servicos {
+  display: flex;             /* Coloca os itens lado a lado */
+  flex-wrap: wrap;           /* Permite quebrar linha em telas pequenas */
+  justify-content: center;   /* Centraliza horizontalmente os itens */
+  gap: 30px;                 /* Espaçamento entre os serviços */
+}
+
+/* ====== Cada bloco de serviço ====== */
+.servico {
+  background: #fff;          /* Fundo branco para destacar o serviço */
+  border-radius: 12px;       /* Cantos arredondados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra leve */
+  padding: 10px;
+  width: 300px;              /* Largura fixa para cada serviço */
+  text-align: center;        /* Centraliza imagem e texto */
+  transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse no bloco */
+.servico:hover {
+  transform: scale(1.05);    /* Leve aumento no hover */
+}
+
+/* ====== Imagens dos serviços ====== */
+.servico img {
+  width: 100%;               /* Faz a imagem ocupar toda a largura do card */
+  height: 200px;             /* Altura fixa menor */
+  object-fit: cover;         /* Corta a imagem mantendo proporção */
+  border-radius: 8px;        /* Cantos arredondados */
+  margin-bottom: 10px;       /* Espaço entre imagem e texto */
+}
+
+/* ====== Texto do serviço ====== */
+.servico p {
+  font-size: 16px;
+  color: #333;
+  font-weight: bold;
+}
+/* ====== Seção principal ====== */
+.hero {
+  display: flex;               /* Organiza texto e imagens lado a lado */
+  flex-wrap: wrap;             /* Permite quebrar em telas pequenas */
+  align-items: center;         /* Alinha verticalmente ao centro */
+  justify-content: space-between;
+  padding: 40px 20px;
+  background-color: #f0f8ff;   /* Azul clarinho de fundo */
+  border-radius: 12px;
+  gap: 20px;
+}
+
+/* ====== Texto da seção hero ====== */
+.hero-texto {
+  flex: 1 1 300px;             /* O texto ocupa pelo menos 300px */
+  text-align: left;
+}
+
+.hero-texto h1 {
+  color: #005eb8;
+  font-size: 32px;
+}
+
+.hero-texto span {
+  color: #ffc107;              /* Destaque em amarelo */
+}
+
+.hero-texto p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.hero-texto .btn {
+  background-color: #005eb8;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.hero-texto .btn:hover {
+  background-color: #003f7d;
+}
+
+/* ====== Imagens lado a lado ====== */
+.hero-imagens {
+  display: flex;               /* Coloca as imagens em linha */
+  flex-wrap: wrap;             /* Quebra em linha em telas pequenas */
+  gap: 15px;                   /* Espaço entre as imagens */
+  justify-content: center;
+  flex: 1 1 600px;
+}
+
+/* ====== Tamanho das imagens ====== */
+.hero-imagens img {
+  width: 350px;                /* Largura menor */
+  height: 350px;               /* Altura proporcional */
+  object-fit: cover;           /* Corta a imagem sem distorcer */
+  border-radius: 10px;         /* Cantos arredondados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Sombra leve */
+  transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse */
+.hero-imagens img:hover {
+  transform: scale(1.05);
+}
+
+/* ====== Responsividade ====== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;    /* Empilha o texto e as imagens no celular */
+    text-align: center;
+  }
+
+  .hero-imagens img {
+    width: 120px;
+    height: 120px;
+  }
+}
+/* Estilo principal da seção "Sobre" */
+.sobre {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px 20px;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Título */
+.sobre h2 {
+  color: #0077b6;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.sobre h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #00b4d8;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Parágrafo */
+.sobre p {
+  color: #333;
+  font-size: 1.8rem;
+  line-height: 2.0;
+  margin-top: 30px;
+  text-align: justify;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .sobre {
+    padding: 60px 30px;
+  }
+
+  .sobre h2 {
+    font-size: 1rem;
+  }
+
+  .sobre p {
+    font-size: 1rem;
+  }
+}
+.formulario {
+  text-align: center;
+  margin-top: 30px;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.formulario p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Botão com as cores da clínica */
+.btn-form {
+  display: inline-block;
+  background-color: #0077b6; /* Azul principal */
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid #ffcc00; /* Borda amarela */
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 119, 182, 0.3);
+}
+
+.btn-form:hover {
+  background-color: #ffcc00; /* Fundo amarelo */
+  color: #003049; /* Texto escuro para contraste */
+  border-color: #0077b6; /* Borda azul */
+  box-shadow: 0 4px 12px rgba(255, 204, 0, 0.4);
+  transform: scale(1.05);
+}
+/* Seção de imagem na página de contato */
+.imagem-contato {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.imagem-contato img {
+  width: 100%;
+  max-width: 270px;
+  height: auto;
+  border-radius: 20px;
+  border: 4px solid #ffcc00; /* borda amarela */
+  box-shadow: 0 6px 18px rgba(0, 119, 182, 0.3); /* sombra azul */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imagem-contato img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(0, 119, 182, 0.5);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .imagem-contato img {
+    max-width: 80%;
+  }
+}
+/* ====== Ajustes para a seção "Sobre" ====== */
+.sobre {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px 20px;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Título menor e mais compacto */
+.sobre h2 {
+  color: #0077b6;
+  font-size: 1.5rem;   /* Diminui o tamanho do título */
+  margin-bottom: 15px; /* Menor espaço abaixo */
+}
+
+/* Texto do parágrafo ajustado */
+.sobre p {
+  color: #333;
+  font-size: 1rem;      /* Letras menores */
+  line-height: 1.4;     /* Reduz a distância entre as linhas */
+  margin-top: 15px;     /* Espaço entre o título e o texto */
+  text-align: justify;  /* Alinha o texto dos dois lados */
+}
+
+/* Responsivo (mantém legível em telas pequenas) */
+@media (max-width: 768px) {
+  .sobre {
+    padding: 30px 20px;
+  }
+
+  .sobre h2 {
+    font-size: 1.2rem;
+  }
+
+  .sobre p {
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+}
+
+
